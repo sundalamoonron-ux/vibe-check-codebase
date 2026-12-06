@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/sundalamoonron-ux/vibe-check-codebase/rank.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
 [![reward](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/sundalamoonron-ux/vibe-check-codebase/reward.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
 
-One funny, specific line naming the vibe this very codebase gives off, for make.fun's "Vibe Check" bounty — a single Python file, a LICENSE, and a README wearing three badges, all employed full-time to smuggle a single sentence into `/output/entry.txt`.
+One funny, specific line naming the vibe this very codebase gives off, for make.fun's "Vibe Check" bounty — one Python file, a LICENSE, and a README in three badges, clocking in every 30 minutes to smuggle one sentence into `/output/entry.txt` past a judge that has read a thousand codebases.
 
 ## Run it
 
